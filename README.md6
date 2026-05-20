@@ -1,0 +1,3 @@
+Ejercicio 6 - BC5
+Crear una interfaz que utilice BorderPane para organizar un botón en cada región (norte, sur, este, oeste y centro).
+Al ejecutar la aplicación se abre una ventana de 400x300 píxeles con el título "Ejercicio 6". Utiliza un BorderPane como layout principal, que divide la pantalla en cinco regiones: Norte (arriba), Sur (abajo), Este (derecha), Oeste (izquierda) y Centro. En cada una de estas posiciones se coloca un botón con su nombre correspondiente.
